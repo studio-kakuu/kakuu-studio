@@ -1,6 +1,6 @@
 # STATUS — いまの状態(作業の最初に読み、終わりに更新する)
 
-最終更新:2026-10-31
+最終更新:2026-12-27
 
 ## 作品一覧
 | No | 作品 | フォルダ | 状態 |
@@ -28,6 +28,9 @@
 - `.claude/settings.json` にマーケットプレイス lemolab とプラグイン lemo-opuscar@lemolab を登録。クラウドでは起動時フック `.claude/hooks/lemo-opuscar-setup.sh` がライブラリ `~/lemo-opuscar` と依存を自動で入れる(Node 22・ffmpeg・Python 3.12・Chromium は環境に既存)
 - テスト映像(5秒・1080×1920・無音):`videos/lemo-opuscar-test/kakuu-lemo-test_1080x1920.mp4` 書き出し成功。ソースは `video/lemo-opuscar-test/`
 - 007 に合うスタイル:`pixel-rpg`(16-bit Pixel RPG)
+
+## 2026-12-27 デザイン基準を白ベースに更新
+- 投稿カバー・情報画像・制作記録・告知・まとめサイトの見出しまわりは、次回制作から `brand/DESIGN.md` に従う。公開済みの投稿・作品・トップページ・アイコンは変更していない
 
 ## 未対応の課題
 - ElevenLabs の API キーの作り直しを検討中
